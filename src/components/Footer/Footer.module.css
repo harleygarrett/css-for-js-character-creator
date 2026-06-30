@@ -5,3 +5,7 @@
   color: white;
   text-align: center;
 }
+
+.footerLink {
+  color: inherit;
+}

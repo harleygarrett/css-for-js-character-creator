@@ -4,10 +4,13 @@
 }
 
 .maxWidthWrapper {
+  position: relative;
+  z-index: 2;
 }
 
 .header {
   padding-bottom: 64px;
+  max-width: 65%;
 }
 
 .title {
@@ -24,7 +27,15 @@
 }
 
 .characterWrapper {
+  position: fixed;
+  right: 0;
+  top: 128px;
+  bottom: 64px;
+  z-index: 1;
+  margin-block: auto;
+  min-height: 500px;
 }
 
 .controlColumn {
+  max-width: 50%;
 }
